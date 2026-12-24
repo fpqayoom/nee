@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+  <string name="editor_title">Layout editor</string>
+  <string name="editor_empty">No rows. Use Add row to start.</string>
+  <string name="editor_nothing_to_undo">Nothing to undo.</string>
+  <string name="editor_saved">Layout saved.</string>
+  <string name="editor_imported">Layout imported.</string>
+  <string name="editor_section_preview">Preview</string>
+  <string name="editor_section_layout">Layout</string>
+  <string name="editor_section_rows">Rows and keys</string>
+  <string name="editor_section_key">Selected key</string>
+  <string name="editor_layout_name">Name</string>
+  <string name="editor_layout_script">Script (for example latin)</string>
+  <string name="editor_row_scale">Row scale</string>
+  <string name="editor_apply">Apply</string>
+  <string name="editor_add_key">+ Key</string>
+  <string name="editor_dup_key">Duplicate key</string>
+  <string name="editor_del_key">Delete key</string>
+  <string name="editor_key_left">Key left</string>
+  <string name="editor_key_right">Key right</string>
+  <string name="editor_add_row">+ Row</string>
+  <string name="editor_dup_row">Duplicate row</string>
+  <string name="editor_del_row">Delete row</string>
+  <string name="editor_row_up">Row up</string>
+  <string name="editor_row_down">Row down</string>
+  <string name="editor_split_row">Split row here</string>
+  <string name="editor_copy_key">Copy key</string>
+  <string name="editor_paste_key">Paste key</string>
+  <string name="editor_copy_slot">Copy slot</string>
+  <string name="editor_paste_slot">Paste slot</string>
+  <string name="editor_undo">Undo</string>
+  <string name="editor_redo">Redo</string>
+  <string name="editor_import">Import file</string>
+  <string name="editor_export_xml">Export XML</string>
+  <string name="editor_export_json">Export JSON</string>
+  <string name="editor_template_blank">New blank layout</string>
+  <string name="editor_template_qwerty">Start from QWERTY</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:hardwareAccelerated="false" android:orientation="vertical" android:background="?attr/colorKeyboard">
+  <!-- Gboard-style suggestion strip: scrollable chips, emoji, expand arrow. -->
+  <com.adiraimaji.customkeyboard.suggestions.CandidatesView android:id="@+id/candidates_view" style="@style/candidates_view">
+    <HorizontalScrollView android:id="@+id/candidates_scroll" style="@style/candidates_scroll">
+      <LinearLayout android:id="@+id/candidates_row" android:layout_width="wrap_content" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical"/>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/candidates_emoji" style="@style/candidates_emoji"/>
+    <Button android:id="@+id/dictionary_switch" style="@style/change_dictionary"/>
+    <ImageView android:id="@+id/candidates_expand" style="@style/candidates_expand"/>
+  </com.adiraimaji.customkeyboard.suggestions.CandidatesView>
+  <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.adiraimaji.customkeyboard.Keyboard2View android:id="@+id/keyboard_view" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <!-- Every suggestion, drawn over the keys while the strip is expanded. -->
+    <com.adiraimaji.customkeyboard.suggestions.CandidatesPanel android:id="@+id/candidates_panel" android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/colorKeyboard" android:visibility="gone">
+      <com.adiraimaji.customkeyboard.suggestions.WrapLayout android:id="@+id/candidates_panel_grid" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="@dimen/candidates_gap"/>
+    </com.adiraimaji.customkeyboard.suggestions.CandidatesPanel>
+  </FrameLayout>
+</LinearLayout>

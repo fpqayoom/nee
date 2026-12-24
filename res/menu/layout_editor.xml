@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:id="@+id/menu_undo" android:title="@string/editor_undo" app:showAsAction="ifRoom" xmlns:app="http://schemas.android.com/apk/res-auto" />
+  <item android:id="@+id/menu_redo" android:title="@string/editor_redo" app:showAsAction="ifRoom" xmlns:app="http://schemas.android.com/apk/res-auto" />
+  <item android:id="@+id/menu_import" android:title="@string/editor_import" />
+  <item android:id="@+id/menu_export_xml" android:title="@string/editor_export_xml" />
+  <item android:id="@+id/menu_export_json" android:title="@string/editor_export_json" />
+  <item android:id="@+id/menu_template_blank" android:title="@string/editor_template_blank" />
+  <item android:id="@+id/menu_template_qwerty" android:title="@string/editor_template_qwerty" />
+</menu>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground">
+
+  <com.google.android.material.appbar.MaterialToolbar
+      android:id="@+id/editor_toolbar"
+      android:layout_width="match_parent"
+      android:layout_height="?attr/actionBarSize"
+      android:background="?attr/colorSurface" />
+
+  <TextView
+      android:id="@+id/editor_banner"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:padding="12dp"
+      android:textColor="#B3261E"
+      android:background="#FCE8E6"
+      android:visibility="gone" />
+
+  <ScrollView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_weight="1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="@string/editor_section_preview"
+          android:textStyle="bold" />
+
+      <com.adiraimaji.customkeyboard.editor.KeyPreviewView
+          android:id="@+id/editor_preview"
+          android:layout_width="match_parent"
+          android:layout_height="140dp" />
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:text="@string/editor_section_layout"
+          android:textStyle="bold" />
+
+      <EditText
+          android:id="@+id/editor_name"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="@string/editor_layout_name"
+          android:singleLine="true" />
+
+      <EditText
+          android:id="@+id/editor_script"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="@string/editor_layout_script"
+          android:singleLine="true" />
+
+      <com.google.android.material.button.MaterialButton
+          android:id="@+id/btn_apply_layout"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="@string/editor_apply" />
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:text="@string/editor_section_rows"
+          android:textStyle="bold" />
+
+      <LinearLayout
+          android:id="@+id/editor_grid"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" />
+
+      <HorizontalScrollView
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_add_key"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_add_key" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_dup_key"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_dup_key" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_del_key"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_del_key" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_key_left"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_key_left" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_key_right"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_key_right" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_add_row"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_add_row" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_dup_row"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_dup_row" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_del_row"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_del_row" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_row_up"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_row_up" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_row_down"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_row_down" />
+          <com.google.android.material.button.MaterialButton
+              android:id="@+id/btn_split_row"
+              style="@style/Widget.Material3.Button.OutlinedButton"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:text="@string/editor_split_row" />
+        </LinearLayout>
+      </HorizontalScrollView>
+
+      <EditText
+          android:id="@+id/editor_row_scale"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:hint="@string/editor_row_scale"
+          android:inputType="numberDecimal"
+          android:singleLine="true" />
+
+      <com.google.android.material.button.MaterialButton
+          android:id="@+id/btn_apply_row"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="@string/editor_apply" />
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:text="@string/editor_section_key"
+          android:textStyle="bold" />
+
+      <LinearLayout
+          android:id="@+id/editor_inspector"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical" />
+
+      <LinearLayout
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_copy_key"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/editor_copy_key" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_paste_key"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/editor_paste_key" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_apply_key"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/editor_apply" />
+      </LinearLayout>
+
+    </LinearLayout>
+  </ScrollView>
+</LinearLayout>
